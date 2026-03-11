@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "AI Security Architect",
+    "description": "Design and implement AI-driven security systems that protect critical infrastructure from advanced cyber threats using machine learning and autonomous defense mechanisms.",
+    "requiredSkills": ["Threat Intelligence", "AI Security", "Zero Trust Architecture", "Advanced Cryptography", "Machine Learning", "Python"],
+    "techStack": ["TensorFlow Security", "Quantum-Safe Encryption", "Neural Firewalls", "AI Threat Modeling", "Autonomous SOC"],
+    "salaryPrediction": "$180,000 – $320,000",
+    "educationPath": "B.Tech in CS/Cybersecurity → M.S. in AI Security → Certified AI Defense Professional",
+    "icon": "shield",
+    "growth": 94,
+    "category": "Cybersecurity"
+  },
+  {
+    "id": 2,
+    "title": "Quantum Software Engineer",
+    "description": "Develop software for quantum computers, creating algorithms that solve complex problems in cryptography, materials science, and optimization far beyond classical computing limits.",
+    "requiredSkills": ["Quantum Computing", "Qiskit", "Linear Algebra", "Quantum Algorithms", "Python", "C++"],
+    "techStack": ["IBM Quantum", "Google Cirq", "Amazon Braket", "Quantum Assembly", "Hybrid Cloud"],
+    "salaryPrediction": "$200,000 – $350,000",
+    "educationPath": "B.S. in Physics/CS → M.S. in Quantum Computing → Quantum Developer Certification",
+    "icon": "atom",
+    "growth": 88,
+    "category": "Quantum Computing"
+  },
+  {
+    "id": 3,
+    "title": "Cyber Defense Strategist",
+    "description": "Lead national and corporate cyber defense operations, coordinating AI-powered defense grids and managing teams of security analysts protecting against state-sponsored attacks.",
+    "requiredSkills": ["Cyber Warfare Strategy", "Incident Response", "Threat Hunting", "SIEM", "Network Security", "Leadership"],
+    "techStack": ["AI-SIEM Platforms", "Threat Intelligence Feeds", "Zero Trust Networks", "Deception Technology", "SOAR"],
+    "salaryPrediction": "$190,000 – $340,000",
+    "educationPath": "B.Tech in CS → M.S. in Cybersecurity → CISSP → Cyber Defense Leadership Program",
+    "icon": "lock",
+    "growth": 91,
+    "category": "Cybersecurity"
+  },
+  {
+    "id": 4,
+    "title": "Climate Technology Engineer",
+    "description": "Build technology solutions to combat climate change, including carbon capture systems, renewable energy optimization, and environmental monitoring platforms.",
+    "requiredSkills": ["Environmental Science", "IoT Systems", "Data Analytics", "Renewable Energy Tech", "Python", "Cloud Computing"],
+    "techStack": ["Carbon Capture AI", "Smart Grid Systems", "Satellite Monitoring", "Green Cloud", "Energy Blockchain"],
+    "salaryPrediction": "$150,000 – $280,000",
+    "educationPath": "B.S. in Environmental Engineering → M.S. in Climate Tech → Green Technology Certification",
+    "icon": "globe",
+    "growth": 86,
+    "category": "Climate Tech"
+  },
+  {
+    "id": 5,
+    "title": "Space Infrastructure Engineer",
+    "description": "Design and maintain the technology infrastructure for space stations, lunar bases, and Mars colonies, ensuring reliable communications and life support systems.",
+    "requiredSkills": ["Systems Engineering", "Embedded Systems", "Communication Protocols", "Robotics", "C/C++", "Aerospace Engineering"],
+    "techStack": ["SpaceOS", "Lunar Network Protocol", "Radiation-Hardened Computing", "Autonomous Habitat Systems", "Space IoT"],
+    "salaryPrediction": "$170,000 – $310,000",
+    "educationPath": "B.S. in Aerospace/CS → M.S. in Space Systems → Space Infrastructure Certification",
+    "icon": "rocket",
+    "growth": 82,
+    "category": "Space Technology"
+  },
+  {
+    "id": 6,
+    "title": "Neural Interface Designer",
+    "description": "Create brain-computer interfaces that allow seamless communication between human minds and digital systems, revolutionizing healthcare, education, and entertainment.",
+    "requiredSkills": ["Neuroscience", "Signal Processing", "UX Design", "Biomedical Engineering", "Machine Learning", "Python"],
+    "techStack": ["Neuralink SDK", "EEG Processing", "Brain-OS API", "Neural Rendering", "Haptic Feedback Systems"],
+    "salaryPrediction": "$190,000 – $360,000",
+    "educationPath": "B.S. in Biomedical Engineering → M.S. in Neurotechnology → Neural Interface Specialist",
+    "icon": "brain",
+    "growth": 95,
+    "category": "Neurotechnology"
+  },
+  {
+    "id": 7,
+    "title": "Digital Ethics Officer",
+    "description": "Ensure AI systems and digital platforms operate ethically, fairly, and transparently. Shape policy and governance for autonomous decision-making systems.",
+    "requiredSkills": ["AI Ethics", "Policy Analysis", "Data Privacy", "Philosophy", "Communication", "Legal Knowledge"],
+    "techStack": ["Fairness Toolkits", "Bias Detection AI", "Privacy Computing", "Governance Platforms", "Audit Automation"],
+    "salaryPrediction": "$140,000 – $260,000",
+    "educationPath": "B.A. in Philosophy/CS → M.S. in AI Ethics → Certified Digital Ethics Professional",
+    "icon": "scale",
+    "growth": 78,
+    "category": "Ethics & Governance"
+  },
+  {
+    "id": 8,
+    "title": "Metaverse Experience Architect",
+    "description": "Design immersive virtual worlds and experiences in the metaverse, blending 3D environments, social interaction, and commerce into seamless digital realities.",
+    "requiredSkills": ["3D Modeling", "VR/AR Development", "UX Design", "Game Engine Programming", "Spatial Computing", "JavaScript"],
+    "techStack": ["Unreal Engine 6", "Unity Metaverse SDK", "WebXR", "Spatial Audio", "Digital Twin Platform"],
+    "salaryPrediction": "$160,000 – $300,000",
+    "educationPath": "B.S. in CS/Design → M.S. in XR Technology → Metaverse Architecture Certification",
+    "icon": "globe2",
+    "growth": 89,
+    "category": "Extended Reality"
+  },
+  {
+    "id": 9,
+    "title": "Biotech Data Scientist",
+    "description": "Apply advanced data science and AI to genomics, drug discovery, and personalized medicine, accelerating breakthroughs in human health and longevity.",
+    "requiredSkills": ["Bioinformatics", "Machine Learning", "Genomics", "Statistics", "Python", "R"],
+    "techStack": ["AlphaFold 3", "CRISPR Analytics", "Genomic Cloud", "Drug Discovery AI", "Health Data Lake"],
+    "salaryPrediction": "$170,000 – $310,000",
+    "educationPath": "B.S. in Biology/CS → M.S. in Bioinformatics → Biotech AI Specialist Certification",
+    "icon": "dna",
+    "growth": 92,
+    "category": "Biotechnology"
+  },
+  {
+    "id": 10,
+    "title": "Autonomous Systems Engineer",
+    "description": "Build self-driving vehicles, delivery drones, and autonomous robots that navigate complex real-world environments safely and efficiently.",
+    "requiredSkills": ["Computer Vision", "Robotics", "Sensor Fusion", "Control Systems", "Deep Learning", "C++"],
+    "techStack": ["ROS 3", "LiDAR Processing", "NVIDIA Drive", "Simulation Platforms", "Edge AI"],
+    "salaryPrediction": "$175,000 – $320,000",
+    "educationPath": "B.S. in Robotics/CS → M.S. in Autonomous Systems → Self-Driving Engineer Nanodegree",
+    "icon": "bot",
+    "growth": 87,
+    "category": "Robotics & Automation"
+  }
+]
